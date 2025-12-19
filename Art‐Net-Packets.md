@@ -15,7 +15,7 @@
 
     let encodedPacket = pollReplyPacket.encode()
 
-    console.log(toHexStringPrtty( encodedPacket )
+    console.log(toHexStringPrtty( encodedPacket, 32 )
 
     let decodedPacket = pollReplyPacket.decode(encodedPacket)
 
