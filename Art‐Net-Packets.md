@@ -9,15 +9,15 @@
     const {MappedBitfield, FixedString, MappedEnum} = require('./src/packets/schemas/fieldTypeExtention')
 
 
-    const pollReplyPacket = new PollReplyPacket
+    const packet = new PollReplyPacket
     
-    console.log(pollReplyPacket)
+    console.log(packet)
 
-    let encodedPacket = pollReplyPacket.encode()
+    let encodedPacket = packet.encode()
 
-    console.log(toHexStringPrtty( encodedPacket, 32 )
+    console.log(toHexStringPretty( encodedPacket, 32 ))
 
-    let decodedPacket = pollReplyPacket.decode(encodedPacket)
+    let decodedPacket = packet.decode(encodedPacket)
 
     console.log(decodedPacket)
 
