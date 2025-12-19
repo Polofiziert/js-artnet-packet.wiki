@@ -4,6 +4,8 @@ Sadly restructure doesnt have functions for the datastructur found in the ArtNet
 So extentions for fieldtypes where needed! 
 
 ```js
+const {MappedBitfield, FixedString, MappedEnum} = require('./src/packets/schemas/fieldTypeExtention')
+const {pollReplySchema} = require('./src/packets/schemas/opPollReply')
 
 let mapBitfield = MappedBitfield({
         indicator: { 
