@@ -24,7 +24,7 @@
 
     let i = 0;
     let sendInteral = setInterval(() => {
-        let buffer = pollReplyPacket.encode()
+        let buffer = pollReplyPacket.encode() // -> With every decode the NodeReport Counter gets incremented
         client.send(buffer, 6454, 'localhost', (err) => {
             if (err) client.close();
             console.log('--- Message sent ---');
