@@ -6,20 +6,20 @@ jap is made out of the jap wrapper obj that gives you access to the Art-Net func
 - artnetNodeManager
 - artnetHelper
 
-## artnetProtocol
+**artnetProtocol**
 sends and receives artnet udp packets from an given or created socket.
 
-## artnetDiscover
+**artnetDiscover**
 Starts a loop sending artPoll packets and replies with artPollReply packets on received artPoll packets.
 This enables discovery of the running packet by other Art-Net devices.
 
-## artnetDmxLoop
+**artnetDmxLoop**
 Starts a loop sending artDmx packets for one universe.
 
-## artnetNodeManager
+**artnetNodeManager**
 Takes artPoll events from artnetProtocol and biulds an library of the connected nodes in the network.
 
-## artnetHelper
+**artnetHelper**
 Little helper functions for you.
 
 # Include the Package
