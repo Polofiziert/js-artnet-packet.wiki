@@ -42,11 +42,21 @@ Testing / mocks | ✅ | ❌ | No binding
 const { jap } = require("./src/jap")
 let japArtnet = new jap
 
+// with given socket
 let artnetProtocol = japArtnet.createArtNetProtocol({
     socket: socket,
-    bind: true,
+    bind: false,
+})
+
+// without given socket
+let artnetProtocol = japArtnet.createArtNetProtocol({
     host: "2.0.0.102",
     port: 6454,
+})
+
+artnetProtocol.send('artDmx', { address, {net: 0, subNet: 0, universe: 0}, [dmxdata] } )
+artnetProtocol.on('artDmx', (data)=>{
+    console.log(data)
 })
 ```
 
