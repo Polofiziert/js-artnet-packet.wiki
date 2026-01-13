@@ -20,7 +20,11 @@ Its meant for professionals and biusinesses. Its still ugly, its still just for 
 # More Help
 ## Sigularity
 [Singularity](https://singularity-uk.com/products/) List of interesting thins
+
 [Art-Net](https://art-net.org.uk/) The Art-Net inventor
+
 [Art-Net View](https://apps.apple.com/us/app/artnetview/id1439166791?mt=12) A neet App to see Art-Net universes on your network. Blocks a port thoug...
+
 [Protocol](https://apps.apple.com/de/app/protokol-midi-osc-monitor/id1451570764)A neet App to see Art-Net packets, nearly all, on your network. Blocks a port thoug...
+
 [MaLighting Dot2](https://www.malighting.com/downloads/products/dot2/) If you dont know MaLighting while dev a Art-Net lib... yeah. Interesting live of yours... Use the free Art-Net univerese for testing. See its behaivior for reference.
