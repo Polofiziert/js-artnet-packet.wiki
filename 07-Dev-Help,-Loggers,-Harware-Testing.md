@@ -10,10 +10,12 @@ Filter:
 
 ## DMX Workshop
 Its only on Windows, thats sad. It looks like from last Century, thats ugly. It works like a charm and is the testing standard, thats nice!
+
 [DMX Workshop](https://singularity-uk.com/product/dmx-workshop/)
 
 ## Art-Net Conformance Tester
 Its meant for professionals and biusinesses. Its still ugly, its still just for windows, and it is the official benchmark for a compliant Art-Net device! And its for biusinesses, its expensive!
+
 [Art-Net](https://singularity-uk.com/product/act/)
 
 
